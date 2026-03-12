@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MYSTERY OF TRADING</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <style>
+
+
+    </style>
+</head>
+
+<body class="font-sans bg-gray-50">
+
+    <!-- HEADER -->
+    <header class="fixed top-0 w-full z-50 bg-black shadow-md border-t-4 border-white border-b-4 border-blue-500">
+        <nav class="container mx-auto flex justify-between items-center py-4 px-6">
+            <div class="logo-container">
+                <img src="image/Remove background project-1 (4).png" alt="Logo" class="h-12 object-contain">
+            </div>
+
+            <!-- Hamburger menu (mobile) -->
+            <div class="md:hidden flex flex-col cursor-pointer space-y-1" id="hamburger">
+                <span class="block w-6 h-0.5 bg-white"></span>
+                <span class="block w-6 h-0.5 bg-white"></span>
+                <span class="block w-6 h-0.5 bg-white"></span>
+            </div>
+
+            <ul id="menu" class="hidden md:flex space-x-6 text-white font-semibold text-lg items-center">
+                <li><a href="#" class="hover:text-blue-500">Home</a></li>
+                <li><a href="#" class="hover:text-blue-500">Gallery</a></li>
+                <li><a href="about.html" class="hover:text-blue-500">About</a></li>
+                <li><a href="contact.html" class="hover:text-blue-500">Contact</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION WITH POPUP ANIMATION -->
+    <section class="hero relative w-full h-[80vh] mt- flex items-center justify-center overflow-hidden">
+        <!-- Animated Gradient Background -->
+
+
+        <!-- Popup Content -->
+        <div id="popupContent"
+            class="absolute text-top-right text-red-500 top-1/20 left-1/2 transform -translate-x-1/2opacity-0 scale-100 transition-all duration-1000">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 text-aline-centre">BUILD YOUR CAREER TODAY WITH MYSTER OF
+                TRADING</h1>
+            <p class="text-sm md:text-2xl mb-12 font-bold text-right max-w-md mx-auto md:mx-0">
+                Learn, Trade, And Grow With Us! </p>
+            <!-- Button aligned to right -->
+            <div class="text-center text-white">
+                <a href="#" class="bg-blue-500 hover:bg-blue-600 px-6 py-3 rounded-md font-semibold transition">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fixed Left Circular DEMAT Button -->
+    <div class="fixed left-4 top-1/2 transform -translate-y-1/2 z-50">
+        <a href="https://angel-one.onelink.me/Wjgr/jp82d28d" target="_blank"
+            class="bg-blue-500 text-white rounded-full w-16 h-16 flex items-center justify-center font-bold shadow-lg hover:bg-blue-600 transition">
+            DEMAT
+        </a>
+    </div>
+
+    <!-- Demat Account Modal BELOW HEADER -->
+    <div id="dematModal" class="hidden bg-black/50 w-full">
+        <div class="bg-white rounded-2xl w-80 mx-auto mt-20 p-6 relative text-center">
+            <button id="closeModal"
+                class="absolute top-2 right-2 text-gray-500 hover:text-gray-800 font-bold">&times;</button>
+            <h2 class="text-xl font-bold mb-4 text-blue-900">Open Demat Account</h2>
+            <p class="mb-4 text-gray-700">Start your investment journey today with a Demat account.</p>
+            <a href="https://angel-one.onelink.me/Wjgr/jp82d28d"
+                class="inline-block bg-blue-500 hover:bg-blue-600 text-white font-semibold px-4 py-2 rounded-md transition">
+                Open Now
+            </a>
+        </div>
+    </div>
+
+    <!-- Fixed Right-Bottom Social Media Buttons -->
+    <div class="fixed right-4 bottom-4 flex flex-col space-y-4 z-50">
+        <a href="https://www.instagram.com/justt.vikash/?hl=en" target="_blank"
+            class="w-12 h-12 bg-pink-500 text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.facebook.com/justt.vikash" target="_blank"
+            class="w-12 h-12 bg-blue-700 text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.youtube.com/@mysteryoftrading_1" target="_blank"
+            class="w-12 h-12 bg-red-600 text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition">
+            <i class="fab fa-youtube"></i>
+        </a>
+    </div>
+
+    <!-- INTRODUCTION -->
+    <section class="who-we-are py-12 px-6  bg-gray-100">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-5xl md:text-5xl font-bold text-blue-900 mb-4 text-center md:text-left">
+                INTRODUCTION
+            </h2>
+
+            <p class="text-gray-800 text-lg md:text-xl leading-relaxed text-left">
+                We are committed to providing the right guidance and better opportunities in the world of trading.
+                Our services aim to give clients a safe, simple, and effective trading experience.
+                We focus on helping our clients grow financially with confidence and professional support.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section bg-gradient-to-r from-blue-900 to-blue-600 text-white text-center py-16 px-6">
+        <h2 class="text-3xl md:text-4xl font-semibold mb-4">LET'S GET IN TOUCH!</h2>
+        <p class="max-w-3xl mx-auto mb-6 text-lg md:text-xl leading-relaxed">
+            "Stop Guessing, Start Analyzing. Let's build your trading edge together." Give us a call or send an email
+            and we will get back to you soon!
+        </p>
+        <a href="contact.html"
+            class="inline-block bg-white text-blue-900 font-semibold px-6 py-3 rounded-lg shadow-md hover:bg-gray-100 transition">Contact
+            Us</a>
+    </section>
+    <!-- FOOTER -->
+    <footer class="bg-blue-900 text-white py-16 px-6">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="font-bold text-lg mb-4">About</h3>
+                ...
+
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-blue-400">Videos</a></li>
+                    <li><a href="#" class="hover:text-blue-400">Photos</a></li>
+                    <li><a href="#" class="hover:text-blue-400">Trading Journey</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4">Social Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="https://www.instagram.com/justt.vikash/?hl=en" target="_blank"
+                            class="hover:text-blue-400">Instagram</a></li>
+                    <li><a href="https://www.youtube.com/@mysteryoftrading_1" target="_blank"
+                            class="hover:text-blue-400">YouTube</a></li>
+                    <li><a href="https://www.facebook.com/justt.vikash" target="_blank"
+                            class="hover:text-blue-400">Facebook</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4">Contact Us</h3>
+                <ul class="space-y-2">
+                    <p>Email: <a href="mailto:vikashdandotiya7@gmail.com"
+                            class="hover:text-blue-400">vikashdandotiya7@gmail.com</a></p>
+                    <p>Phone: <a href="tel:+919522886070" class="hover:text-blue-400">+91-9522886070</a></p>
+                    <p>Phone: <a href="tel:+916261745836" class="hover:text-blue-400">+91-6261745836</a></p>
+                </ul>
+            </div>
+        </div>
+
+        <div class="mt-8 text-center text-blue-300 font-semibold">
+            Visit Count: <span id="visitCount">0</span>
+        </div>
+
+        <hr class="my-8 border-blue-700" />
+
+        <div class="flex flex-col md:flex-row items-center justify-between text-gray-300 text-sm px-6">
+            <div class="mb-2 md:mb-0">
+                © 2026 All rights reserved. <strong>MYSTERY OF TRADING.</strong>
+            </div>
+
+            <div class="space-x-4 font-semibold">
+                <a href="#" class="hover:text-blue-400">Privacy Policy</a>
+                <span>|</span>
+                <a href="#" class="hover:text-blue-400">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Hero popup animation
+        const popup = document.getElementById('popupContent');
+        window.addEventListener('load', () => {
+            popup.classList.remove('opacity-0', 'scale-90');
+            popup.classList.add('opacity-100', 'scale-100');
+        });
+
+        // DEMAT Modal
+        const dematBtn = document.getElementById('dematBtn');
+        const dematModal = document.getElementById('dematModal');
+        const closeModal = document.getElementById('closeModal');
+
+        dematBtn.addEventListener('click', () => {
+            dematModal.classList.remove('hidden');
+            dematModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        });
+
+        closeModal.addEventListener('click', () => {
+            dematModal.classList.add('hidden');
+            dematModal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        });
+
+        dematModal.addEventListener('click', (e) => {
+            if (e.target === dematModal) {
+                dematModal.classList.add('hidden');
+                dematModal.classList.remove('flex');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Hamburger toggle
+        const hamburger = document.getElementById('hamburger');
+        const menu = document.getElementById('menu');
+
+        hamburger.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>

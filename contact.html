@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact & Social</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white">
+
+    <!-- HEADER -->
+    <header class="bg-black sticky top-0 z-50">
+        <nav class="flex items-center justify-between p-6">
+            <div class="logo-container">
+                <img src="image/Remove background project-1 (4).png" alt="Logo" class="h-12">
+            </div>
+            <ul class="flex space-x-6">
+                <li><a href="index.html" class="hover:text-gray-300">Home</a></li>
+                <li><a href="#" class="hover:text-gray-300">Gallery</a></li>
+                <li><a href="about.html" class="hover:text-gray-300">About Us</a></li>
+                <li><a href="contact.html" class="hover:text-gray-300">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECTION 1: CONTACT FORM -->
+    <section class="min-h-screen flex items-start justify-center pt-20 px-4">
+        <div id="contact-form"
+            class="w-full max-w-lg p-8 rounded-3xl opacity-0 translate-y-20 bg-white/10 backdrop-blur-md transition-all duration-1000">
+            <h2 class="text-3xl text-white text-center font-bold mb-6">Contact Us</h2>
+            <form class="space-y-4" action="https://formsubmit.co/sujeetdandotiya@gmail.com" method="POST">
+                <input type="text" name="first_name" placeholder="First Name"
+                    class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/50 text-white" required>
+                <input type="text" name="last_name" placeholder="Last Name"
+                    class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/50 text-white" required>
+                <input type="email" name="email" placeholder="Your Email"
+                    class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/50 text-white" required>
+                <input type="tel" name="contact_number" placeholder="Contact Number"
+                    class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/50 text-white" required>
+                <textarea name="message" rows="4" placeholder="Your Message"
+                    class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/50 text-white"
+                    required></textarea>
+                <input type="hidden" name="_captcha" value="false">
+                <button type="submit"
+                    class="w-full bg-white/20 text-white py-3 rounded-xl hover:bg-white/30 transition">Send
+                    Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SOCIAL MEDIA LINKS -->
+    <section class="h-screen flex flex-col items-center justify-center px-4">
+        <h1 class="text-white text-4xl mb-10 font-bold">Follow Us</h1>
+        <div class="flex flex-wrap justify-center gap-6">
+            <a href="https://www.instagram.com/justt.vikash/?hl=en" target="_blank"
+                class="bg-white/10 text-white rounded-2xl p-6 flex flex-col items-center hover:scale-110 transition">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" class="w-12 mb-2">
+                <span>Instagram</span>
+            </a>
+
+            <a href="https://wa.me/919522886070" target="_blank"
+                class="bg-white/10 text-white rounded-2xl p-6 flex flex-col items-center hover:scale-110 transition">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" class="w-12 mb-2">
+                <span>WhatsApp</span>
+            </a>
+
+            <a href="https://facebook.com/justt.vikash" target="_blank"
+                class="bg-white/10 text-white rounded-2xl p-6 flex flex-col items-center hover:scale-110 transition">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" class="w-12 mb-2">
+                <span>Facebook</span>
+            </a>
+
+            <a href="https://youtube.com/@mysteryoftrading_1" target="_blank"
+                class="bg-white/10 text-white rounded-2xl p-6 flex flex-col items-center hover:scale-110 transition">
+                <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" class="w-12 mb-2">
+                <span>YouTube</span>
+            </a>
+
+            <a href="tel:+919522886070"
+                class="bg-white/10 text-white rounded-2xl p-6 flex flex-col items-center hover:scale-110 transition">
+                <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" class="w-12 mb-2">
+                <span>MYSTERY OF TRADING</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-blue-900 text-white py-16 px-6">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="font-bold text-lg mb-4">About</h3>
+                <h3 class="font-bold text-lg mb-4">About</h3>
+                <a href=""><b>&bull;</b></a> <br>
+                <a href=""><b>&bull;</b></a><br>
+                <a href=""><b>&bull;</b></a>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-blue-400">Videos</a></li>
+                    <li><a href="#" class="hover:text-blue-400">Photos</a></li>
+                    <li><a href="#" class="hover:text-blue-400">Trading Journey</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4">Social Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="https://www.instagram.com/justt.vikash/?hl=en" target="_blank"
+                            class="hover:text-blue-400">Instagram</a></li>
+                    <li><a href="https://youtube.com/@mysteryoftrading_1" target="_blank"
+                            class="hover:text-blue-400">YouTube</a></li>
+                    <li><a href="https://facebook.com/justt.vikash" target="_blank"
+                            class="hover:text-blue-400">Facebook</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4">Contact Us</h3>
+                <ul class="space-y-2">
+                    <li>Email: <a href="mailto:vikashdandotiya7@gmail.com"
+                            class="hover:text-blue-400">vikashdandotiya7@gmail.com</a></li>
+                    <li>Phone: <a href="tel:+919522886070" class="hover:text-blue-400">+91-9522886070</a></li>
+                    <li>Phone: <a href="tel:+916261745836" class="hover:text-blue-400">+91-6261745836</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="mt-8 text-center text-blue-300 font-semibold">
+            Visit Count: <span id="visitCount">0</span>
+        </div>
+
+        <hr class="my-8 border-blue-700" />
+
+        <div class="flex flex-col md:flex-row items-center justify-between text-gray-300 text-sm px-6">
+            <div class="mb-2 md:mb-0">
+                © 2026 All rights reserved. <strong>MYSTERY OF TRADING.</strong>
+            </div>
+            <div class="space-x-4 font-semibold">
+                <a href="#" class="hover:text-blue-400">Privacy Policy</a> |
+                <a href="#" class="hover:text-blue-400">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCROLL ANIMATION SCRIPT -->
+    <script>
+        const form = document.getElementById("contact-form");
+        window.addEventListener("scroll", () => {
+            const scrollPosition = window.scrollY + window.innerHeight;
+            const formTop = form.offsetTop;
+            if (scrollPosition > formTop - 100) {
+                form.classList.remove("opacity-0", "translate-y-20");
+                form.classList.add("opacity-100", "translate-y-0");
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,92 @@
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Contact -->
+        <div class="footer-column contact-info">
+
+            <h3>Contact Us</h3>
+
+            <p>Email: sujeetdandotiya@gmail.com</p>
+
+            <p>Phone: +91-6261745836</p>
+
+            <p>Phone: +91-6267652566</p>
+
+            <div class="social-icons">
+
+                <a href="#">Facebook</a>
+
+                <a href="#">Twitter</a>
+
+                <a href="#">YouTube</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="#">School ERP</a></li>
+
+                <li><a href="#">School Website</a></li>
+
+                <li><a href="#">SMS Service</a></li>
+
+                <li><a href="#">Hospital Automation</a></li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- Explore -->
+        <div class="footer-column">
+
+            <h3>Explore</h3>
+
+            <ul>
+
+                <li><a href="#">School ERP In Gwalior</a></li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <div class="visit">
+
+        Visit Count :
+        <span id="visitCount">0</span>
+
+    </div>
+
+
+    <script>
+
+        fetch("/api/visit-count")
+            .then(res => res.json())
+            .then(data => {
+
+                document.getElementById("visitCount").innerText = data.totalVisits;
+
+            });
+
+    </script>
+
+
+    <div class="footer-bottom">
+
+        2026 © copyrights SD Softech
+
+    </div>
+
+</footer>
